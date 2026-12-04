@@ -1,6 +1,6 @@
 {
-  "updated": "Dec 03, 2026",
-  "collected_at": "2026-12-03T12:43:25.838566+00:00",
+  "updated": "Dec 04, 2026",
+  "collected_at": "2026-12-04T19:16:11.389118+00:00",
   "repos": [
     {
       "name": "Agent-Tesla-Malware-Analysis-and-Detection-Engineering",
@@ -44,7 +44,7 @@
         "github-pages",
         "portfolio"
       ],
-      "pushed_at": "2026-12-03T12:41:54Z",
+      "pushed_at": "2026-12-04T19:14:19Z",
       "stargazers_count": 0
     },
     {
@@ -135,7 +135,7 @@
     {
       "name": "STIX-TAXII-Threat-Intel-Automated-Summary",
       "topics": [],
-      "pushed_at": "2026-12-03T08:07:35Z",
+      "pushed_at": "2026-12-04T08:09:07Z",
       "stargazers_count": 0
     },
     {
@@ -1349,13 +1349,41 @@
     {
       "name": "STIX-TAXII-Threat-Intel-Automated-Summary",
       "languages": {
-        "Python": 10654,
-        "JavaScript": 1257,
-        "CSS": 450,
-        "HTML": 65
+        "Python": 10714,
+        "JavaScript": 1563,
+        "CSS": 309,
+        "HTML": 34
       },
-      "files": 118,
+      "files": 132,
       "commits": [
+        {
+          "sha": "75e010ed757a44c54563ba9315e7840a823526e5",
+          "date": "2026-12-03T17:01:10Z"
+        },
+        {
+          "sha": "a04f02a864bfe5e6069147106697d84d00175f33",
+          "date": "2026-12-03T16:59:38Z"
+        },
+        {
+          "sha": "939b303e6d77361b02b2be7dd2f8fed235e49e60",
+          "date": "2026-12-03T16:56:09Z"
+        },
+        {
+          "sha": "b1b44100f35ea1f950f558e53f7d3726cb1a2cce",
+          "date": "2026-12-03T14:06:24Z"
+        },
+        {
+          "sha": "3f2f99cb62a5916f6d5d99b0ae3bfb71c3721456",
+          "date": "2026-12-03T14:04:37Z"
+        },
+        {
+          "sha": "f3a742adbfdd719edf197d9669b56cb7aee0f4c9",
+          "date": "2026-12-03T13:12:25Z"
+        },
+        {
+          "sha": "c09ea00c64f431a466ec34fbc3da378ae629be98",
+          "date": "2026-12-03T13:10:51Z"
+        },
         {
           "sha": "20b85eec39a02c65a3c836ef00803ac2e142e430",
           "date": "2026-12-02T20:40:33Z"
