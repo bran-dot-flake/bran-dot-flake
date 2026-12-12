@@ -1,6 +1,6 @@
 {
-  "updated": "Dec 11, 2026",
-  "collected_at": "2026-12-11T03:39:05.955967+00:00",
+  "updated": "Dec 12, 2026",
+  "collected_at": "2026-12-12T03:30:23.096414+00:00",
   "repos": [
     {
       "name": "Agent-Tesla-Malware-Analysis-and-Detection-Engineering",
@@ -44,7 +44,7 @@
         "github-pages",
         "portfolio"
       ],
-      "pushed_at": "2026-12-11T03:38:00Z",
+      "pushed_at": "2026-12-12T03:29:19Z",
       "stargazers_count": 0
     },
     {
@@ -135,7 +135,7 @@
     {
       "name": "STIX-TAXII-Threat-Intel-Automated-Summary",
       "topics": [],
-      "pushed_at": "2026-12-10T08:09:14Z",
+      "pushed_at": "2026-12-11T08:07:32Z",
       "stargazers_count": 0
     },
     {
@@ -515,13 +515,17 @@
     {
       "name": "bran-dot-flake.github.io",
       "languages": {
-        "JavaScript": 1861,
-        "CSS": 606,
+        "JavaScript": 1525,
+        "CSS": 645,
         "Python": 504,
-        "HTML": 281
+        "HTML": 315
       },
-      "files": 100,
+      "files": 102,
       "commits": [
+        {
+          "sha": "dd135c1f1ab577e3e5f3b13e117b3a7d116f78ea",
+          "date": "2026-12-11T15:28:51Z"
+        },
         {
           "sha": "92f2f3d9c0aeab8a26f4c00624530f1bf4409291",
           "date": "2026-11-12T13:08:08Z"
