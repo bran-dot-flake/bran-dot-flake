@@ -1,6 +1,6 @@
 {
-  "updated": "Dec 15, 2026",
-  "collected_at": "2026-12-15T07:47:24.580342+00:00",
+  "updated": "Dec 16, 2026",
+  "collected_at": "2026-12-16T04:47:46.832962+00:00",
   "repos": [
     {
       "name": "Agent-Tesla-Malware-Analysis-and-Detection-Engineering",
@@ -44,7 +44,7 @@
         "github-pages",
         "portfolio"
       ],
-      "pushed_at": "2026-12-15T07:45:56Z",
+      "pushed_at": "2026-12-16T04:47:11Z",
       "stargazers_count": 0
     },
     {
@@ -135,7 +135,7 @@
     {
       "name": "STIX-TAXII-Threat-Intel-Automated-Summary",
       "topics": [],
-      "pushed_at": "2026-12-14T08:08:13Z",
+      "pushed_at": "2026-12-15T08:05:57Z",
       "stargazers_count": 0
     },
     {
