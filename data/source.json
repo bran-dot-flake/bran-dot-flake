@@ -1,6 +1,6 @@
 {
-  "updated": "Dec 16, 2026",
-  "collected_at": "2026-12-16T19:58:19.645587+00:00",
+  "updated": "Dec 17, 2026",
+  "collected_at": "2026-12-17T16:44:12.849531+00:00",
   "repos": [
     {
       "name": "Agent-Tesla-Malware-Analysis-and-Detection-Engineering",
@@ -44,7 +44,7 @@
         "github-pages",
         "portfolio"
       ],
-      "pushed_at": "2026-12-16T19:57:35Z",
+      "pushed_at": "2026-12-17T16:42:49Z",
       "stargazers_count": 0
     },
     {
@@ -135,7 +135,7 @@
     {
       "name": "STIX-TAXII-Threat-Intel-Automated-Summary",
       "topics": [],
-      "pushed_at": "2026-12-16T08:07:33Z",
+      "pushed_at": "2026-12-17T08:09:01Z",
       "stargazers_count": 0
     },
     {
@@ -515,13 +515,29 @@
     {
       "name": "bran-dot-flake.github.io",
       "languages": {
-        "JavaScript": 1525,
-        "CSS": 645,
+        "JavaScript": 1654,
+        "CSS": 667,
         "Python": 504,
-        "HTML": 315
+        "HTML": 319
       },
-      "files": 102,
+      "files": 103,
       "commits": [
+        {
+          "sha": "1d42a4e47f7d11ae1a238268e57042bcf33c16b8",
+          "date": "2026-12-17T16:01:44Z"
+        },
+        {
+          "sha": "1610bc329c9d53602590002a81271bc795a049bd",
+          "date": "2026-12-17T15:44:35Z"
+        },
+        {
+          "sha": "4451eb7b2ab8814f45a1d5a7df3e91e046a3e0b8",
+          "date": "2026-12-17T15:33:32Z"
+        },
+        {
+          "sha": "e1ebb612e97fc038b2b4081d4e1ba820665e822a",
+          "date": "2026-12-17T15:29:52Z"
+        },
         {
           "sha": "dd135c1f1ab577e3e5f3b13e117b3a7d116f78ea",
           "date": "2026-12-11T15:28:51Z"
@@ -802,12 +818,7 @@
       "name": "Network-Traffic-Analysis-with-Wireshark",
       "languages": {},
       "files": 57,
-      "commits": [
-        {
-          "sha": "7ddc2bafd8b779330cbeaf27d81dd9d79fd8f277",
-          "date": "2026-09-18T12:45:31Z"
-        }
-      ]
+      "commits": []
     },
     {
       "name": "NoSignal-Hack-The-Box-Writeup",
