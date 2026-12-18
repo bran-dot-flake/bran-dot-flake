@@ -1,6 +1,6 @@
 {
-  "updated": "Dec 17, 2026",
-  "collected_at": "2026-12-17T16:44:12.849531+00:00",
+  "updated": "Dec 18, 2026",
+  "collected_at": "2026-12-18T16:23:23.033221+00:00",
   "repos": [
     {
       "name": "Agent-Tesla-Malware-Analysis-and-Detection-Engineering",
@@ -44,7 +44,7 @@
         "github-pages",
         "portfolio"
       ],
-      "pushed_at": "2026-12-17T16:42:49Z",
+      "pushed_at": "2026-12-18T16:22:14Z",
       "stargazers_count": 0
     },
     {
@@ -76,6 +76,18 @@
         "splunk"
       ],
       "pushed_at": "2026-11-09T19:03:00Z",
+      "stargazers_count": 0
+    },
+    {
+      "name": "Least-Privilege-IAM-Design",
+      "topics": [],
+      "pushed_at": "2026-12-18T16:21:25Z",
+      "stargazers_count": 0
+    },
+    {
+      "name": "Machine-Learning-Security-Lab",
+      "topics": [],
+      "pushed_at": "2026-12-18T15:52:51Z",
       "stargazers_count": 0
     },
     {
@@ -135,7 +147,7 @@
     {
       "name": "STIX-TAXII-Threat-Intel-Automated-Summary",
       "topics": [],
-      "pushed_at": "2026-12-17T08:09:01Z",
+      "pushed_at": "2026-12-18T08:08:07Z",
       "stargazers_count": 0
     },
     {
@@ -515,13 +527,29 @@
     {
       "name": "bran-dot-flake.github.io",
       "languages": {
-        "JavaScript": 1654,
-        "CSS": 667,
+        "JavaScript": 1890,
+        "CSS": 695,
         "Python": 504,
-        "HTML": 319
+        "HTML": 376
       },
-      "files": 103,
+      "files": 105,
       "commits": [
+        {
+          "sha": "f3c80f0dbbad821a449236bec1680a4c3639d847",
+          "date": "2026-12-18T14:18:23Z"
+        },
+        {
+          "sha": "c000a964f2c1fb190723fc4ddc02c22b70793379",
+          "date": "2026-12-17T18:51:38Z"
+        },
+        {
+          "sha": "6ac22290a2d10b46b53c819700a2a338e51b0e90",
+          "date": "2026-12-17T18:42:57Z"
+        },
+        {
+          "sha": "b0609c05dc15e7cd407b323d920ad167fdf1983a",
+          "date": "2026-12-17T18:27:17Z"
+        },
         {
           "sha": "1d42a4e47f7d11ae1a238268e57042bcf33c16b8",
           "date": "2026-12-17T16:01:44Z"
@@ -811,6 +839,150 @@
         {
           "sha": "5cff46083377917008ed52f3ab4c814aea6646df",
           "date": "2026-11-05T20:49:16Z"
+        }
+      ]
+    },
+    {
+      "name": "Least-Privilege-IAM-Design",
+      "languages": {},
+      "files": 6,
+      "commits": [
+        {
+          "sha": "4898a80ce85ed437251ac2e4ea55ce41dbf03133",
+          "date": "2026-12-18T16:00:58Z"
+        },
+        {
+          "sha": "967e0937bedf7e79029f3eb325cc42236b0fcb9e",
+          "date": "2026-12-18T15:50:21Z"
+        },
+        {
+          "sha": "5e67ee77d8173e12d9373851e4cc7bb972809135",
+          "date": "2026-12-18T14:53:05Z"
+        }
+      ]
+    },
+    {
+      "name": "Machine-Learning-Security-Lab",
+      "languages": {
+        "Jupyter Notebook": 1383
+      },
+      "files": 22,
+      "commits": [
+        {
+          "sha": "531f63ea773bde8a7b2ba445a84b71d53295068b",
+          "date": "2026-12-18T15:52:51Z"
+        },
+        {
+          "sha": "fb43397ca814e0a282568e3e7e5baca105227b0a",
+          "date": "2026-12-18T14:14:08Z"
+        },
+        {
+          "sha": "7aaecdae44d512a31300aa17d50da24649818159",
+          "date": "2026-12-18T14:12:01Z"
+        },
+        {
+          "sha": "3b131eaca53c0b0b381548687c2df7fd9e693a1c",
+          "date": "2026-12-17T21:18:57Z"
+        },
+        {
+          "sha": "80c35ba89e0745643fe2fd5b0d11429c7e5bc18b",
+          "date": "2026-12-17T20:52:15Z"
+        },
+        {
+          "sha": "28b7cb65833f2f50765a4f342e8db7dd897a3584",
+          "date": "2026-12-17T20:46:27Z"
+        },
+        {
+          "sha": "0f5cae11ef8b805494719329c76a8ad15a996135",
+          "date": "2026-12-17T20:23:49Z"
+        },
+        {
+          "sha": "10a0c2f54b53fd0dd0958207404d2fbd127043ee",
+          "date": "2026-12-17T20:15:52Z"
+        },
+        {
+          "sha": "a28cce6147d455a2cfde8c5d438cbebdc212bfee",
+          "date": "2026-12-17T20:13:28Z"
+        },
+        {
+          "sha": "7c3cd4df60e8db8e28b33f5b7ef7e875f80c143c",
+          "date": "2026-12-17T20:05:58Z"
+        },
+        {
+          "sha": "ea12d96fbdb97bf2e011fac24d7434c27925313b",
+          "date": "2026-12-17T20:02:47Z"
+        },
+        {
+          "sha": "6b5715815e92259fc12bf97a6d4a060e9d84105a",
+          "date": "2026-12-17T19:55:00Z"
+        },
+        {
+          "sha": "9982f94a6e5d7db23b95827398cdce917dab47ad",
+          "date": "2026-12-17T16:29:49Z"
+        },
+        {
+          "sha": "5144f184bfa375ce6cec23cebb83570bd273e1d9",
+          "date": "2026-12-15T15:00:15Z"
+        },
+        {
+          "sha": "f387a7056c46922146d87f14378605144baef3b5",
+          "date": "2026-12-15T14:54:56Z"
+        },
+        {
+          "sha": "07d7ab71ed8d076b5313b62dacaccd3da936dc30",
+          "date": "2026-12-15T14:53:52Z"
+        },
+        {
+          "sha": "68015ef22e9c730cb19c1ea8bda8e4aa599d1e97",
+          "date": "2026-12-15T14:51:13Z"
+        },
+        {
+          "sha": "d64afe9866a1ca860bde06c310591ec16083109f",
+          "date": "2026-12-15T14:49:36Z"
+        },
+        {
+          "sha": "e0fc79f103f8e6bcffc74a4fe36a0dfe20ce8034",
+          "date": "2026-12-15T14:36:13Z"
+        },
+        {
+          "sha": "ec481f3be784b73d8d833b7ed3879b3ccd178c7d",
+          "date": "2026-12-15T14:34:48Z"
+        },
+        {
+          "sha": "ff0a041ed9651fe235c2481882a6e9a3adacfd77",
+          "date": "2026-12-15T14:26:37Z"
+        },
+        {
+          "sha": "b882d916a97422bc65fd979188841afb8a4f13fe",
+          "date": "2026-12-15T14:25:40Z"
+        },
+        {
+          "sha": "c0b02ef9474c5f2e16eb511b2af43b44849da13f",
+          "date": "2026-12-15T14:23:56Z"
+        },
+        {
+          "sha": "0add2ae4f3be0f0f39ad816968d3338e7abc01ed",
+          "date": "2026-12-15T14:01:13Z"
+        },
+        {
+          "sha": "fcb31152c171ca9827a9b1d275f54143712597b6",
+          "date": "2026-12-15T13:36:00Z"
+        },
+        {
+          "sha": "cbba6268c107b890815685a385eb76776ae9c9a2",
+          "date": "2026-12-14T21:25:31Z"
+        },
+        {
+          "sha": "ac86982c7843d3559e8fbc8a1652b27ba0ae4b56",
+          "date": "2026-12-14T21:24:24Z"
+        },
+        {
+          "sha": "162fe76ef6d5b2936121b7dc26fd9b3a52639129",
+          "date": "2026-12-14T21:21:02Z"
+        },
+        {
+          "sha": "6659ab87fcc5a5f4a9158a7739be3437ea4fa196",
+          "date": "2026-12-14T21:06:50Z"
         }
       ]
     },

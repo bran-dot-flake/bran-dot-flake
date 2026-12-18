@@ -1,14 +1,15 @@
 {
-  "updated": "Dec 17, 2026",
-  "lines_of_code": 19567,
-  "tracked_files": 518,
-  "commits_90d": 273,
-  "repositories": 15,
+  "updated": "Dec 18, 2026",
+  "lines_of_code": 21271,
+  "tracked_files": 548,
+  "commits_90d": 309,
+  "repositories": 17,
   "languages": {
     "Python": 15000,
-    "JavaScript": 3238,
-    "CSS": 976,
-    "HTML": 353
+    "JavaScript": 3474,
+    "CSS": 1004,
+    "HTML": 410,
+    "Jupyter Notebook": 1383
   },
   "specializations": {
     "DFIR": 4,
