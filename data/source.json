@@ -1,6 +1,6 @@
 {
-  "updated": "Dec 18, 2026",
-  "collected_at": "2026-12-18T16:23:23.033221+00:00",
+  "updated": "Dec 19, 2026",
+  "collected_at": "2026-12-19T15:30:54.774498+00:00",
   "repos": [
     {
       "name": "Agent-Tesla-Malware-Analysis-and-Detection-Engineering",
@@ -44,7 +44,7 @@
         "github-pages",
         "portfolio"
       ],
-      "pushed_at": "2026-12-18T16:22:14Z",
+      "pushed_at": "2026-12-19T15:30:11Z",
       "stargazers_count": 0
     },
     {
@@ -79,15 +79,9 @@
       "stargazers_count": 0
     },
     {
-      "name": "Least-Privilege-IAM-Design",
-      "topics": [],
-      "pushed_at": "2026-12-18T16:21:25Z",
-      "stargazers_count": 0
-    },
-    {
       "name": "Machine-Learning-Security-Lab",
       "topics": [],
-      "pushed_at": "2026-12-18T15:52:51Z",
+      "pushed_at": "2026-12-18T17:55:37Z",
       "stargazers_count": 0
     },
     {
@@ -147,7 +141,7 @@
     {
       "name": "STIX-TAXII-Threat-Intel-Automated-Summary",
       "topics": [],
-      "pushed_at": "2026-12-18T08:08:07Z",
+      "pushed_at": "2026-12-19T08:09:05Z",
       "stargazers_count": 0
     },
     {
@@ -527,13 +521,17 @@
     {
       "name": "bran-dot-flake.github.io",
       "languages": {
-        "JavaScript": 1890,
+        "JavaScript": 1889,
         "CSS": 695,
         "Python": 504,
         "HTML": 376
       },
-      "files": 105,
+      "files": 106,
       "commits": [
+        {
+          "sha": "84e000d5c3cd7cb92b82bc95f1145617ef57ccd3",
+          "date": "2026-12-18T21:28:55Z"
+        },
         {
           "sha": "f3c80f0dbbad821a449236bec1680a4c3639d847",
           "date": "2026-12-18T14:18:23Z"
@@ -843,25 +841,6 @@
       ]
     },
     {
-      "name": "Least-Privilege-IAM-Design",
-      "languages": {},
-      "files": 6,
-      "commits": [
-        {
-          "sha": "4898a80ce85ed437251ac2e4ea55ce41dbf03133",
-          "date": "2026-12-18T16:00:58Z"
-        },
-        {
-          "sha": "967e0937bedf7e79029f3eb325cc42236b0fcb9e",
-          "date": "2026-12-18T15:50:21Z"
-        },
-        {
-          "sha": "5e67ee77d8173e12d9373851e4cc7bb972809135",
-          "date": "2026-12-18T14:53:05Z"
-        }
-      ]
-    },
-    {
       "name": "Machine-Learning-Security-Lab",
       "languages": {
         "Jupyter Notebook": 1383
@@ -869,52 +848,52 @@
       "files": 22,
       "commits": [
         {
-          "sha": "531f63ea773bde8a7b2ba445a84b71d53295068b",
-          "date": "2026-12-18T15:52:51Z"
+          "sha": "b6bfc04a5c3f970f6649e653651c3b970fa2839e",
+          "date": "2026-12-18T17:55:11Z"
         },
         {
-          "sha": "fb43397ca814e0a282568e3e7e5baca105227b0a",
-          "date": "2026-12-18T14:14:08Z"
+          "sha": "9119b4fc19a270f5135b8c84ac6e9417c39f9010",
+          "date": "2026-12-18T17:55:11Z"
         },
         {
-          "sha": "7aaecdae44d512a31300aa17d50da24649818159",
-          "date": "2026-12-18T14:12:01Z"
+          "sha": "0789c40df5012c7a8d0667edbec14f075b4531d9",
+          "date": "2026-12-18T17:55:09Z"
         },
         {
-          "sha": "3b131eaca53c0b0b381548687c2df7fd9e693a1c",
-          "date": "2026-12-17T21:18:57Z"
+          "sha": "fa46bd1b10e1db6d6e8b5af5ac471017d90bbb62",
+          "date": "2026-12-18T17:55:09Z"
         },
         {
-          "sha": "80c35ba89e0745643fe2fd5b0d11429c7e5bc18b",
-          "date": "2026-12-17T20:52:15Z"
+          "sha": "228d5e6211655d6096f3feca98ebcff922d38f67",
+          "date": "2026-12-18T17:55:08Z"
         },
         {
-          "sha": "28b7cb65833f2f50765a4f342e8db7dd897a3584",
-          "date": "2026-12-17T20:46:27Z"
+          "sha": "b88e0bdf7f1d74b3be06c4a94b46b5e8ebeace68",
+          "date": "2026-12-18T17:55:07Z"
         },
         {
-          "sha": "0f5cae11ef8b805494719329c76a8ad15a996135",
-          "date": "2026-12-17T20:23:49Z"
+          "sha": "5189eb98d7e8085516a44aeb45d910821de90890",
+          "date": "2026-12-18T17:55:06Z"
         },
         {
-          "sha": "10a0c2f54b53fd0dd0958207404d2fbd127043ee",
-          "date": "2026-12-17T20:15:52Z"
+          "sha": "e18cf55a5294ead5797ec8d92cbb2046c37283b1",
+          "date": "2026-12-18T17:55:05Z"
         },
         {
-          "sha": "a28cce6147d455a2cfde8c5d438cbebdc212bfee",
-          "date": "2026-12-17T20:13:28Z"
+          "sha": "b9a4b67834156a901cf7f1c51e2737468aae8c79",
+          "date": "2026-12-18T17:55:04Z"
         },
         {
-          "sha": "7c3cd4df60e8db8e28b33f5b7ef7e875f80c143c",
-          "date": "2026-12-17T20:05:58Z"
+          "sha": "3c38ecc63061cb55b5e51637d30e1f7124f4adef",
+          "date": "2026-12-18T17:55:03Z"
         },
         {
-          "sha": "ea12d96fbdb97bf2e011fac24d7434c27925313b",
-          "date": "2026-12-17T20:02:47Z"
+          "sha": "4531d35adcbc407f9e2bc751f2be898ace4418f7",
+          "date": "2026-12-18T17:55:02Z"
         },
         {
-          "sha": "6b5715815e92259fc12bf97a6d4a060e9d84105a",
-          "date": "2026-12-17T19:55:00Z"
+          "sha": "3a8f7b7239c55bf4e11cbf036b59d80ffeead2a0",
+          "date": "2026-12-18T17:54:16Z"
         },
         {
           "sha": "9982f94a6e5d7db23b95827398cdce917dab47ad",
