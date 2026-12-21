@@ -1,13 +1,13 @@
 {
-  "updated": "Dec 20, 2026",
-  "lines_of_code": 21270,
-  "tracked_files": 543,
-  "commits_90d": 307,
-  "repositories": 16,
+  "updated": "Dec 21, 2026",
+  "lines_of_code": 21399,
+  "tracked_files": 536,
+  "commits_90d": 316,
+  "repositories": 17,
   "languages": {
     "Python": 15000,
-    "JavaScript": 3473,
-    "CSS": 1004,
+    "JavaScript": 3596,
+    "CSS": 1010,
     "HTML": 410,
     "Jupyter Notebook": 1383
   },
@@ -15,7 +15,7 @@
     "DFIR": 4,
     "Threat hunting": 2,
     "Automation": 2,
-    "Cloud security": 1,
+    "Cloud security": 2,
     "Network analysis": 2
   }
 }

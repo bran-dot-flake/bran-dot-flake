@@ -1,6 +1,6 @@
 {
-  "updated": "Dec 20, 2026",
-  "collected_at": "2026-12-20T15:43:39.938972+00:00",
+  "updated": "Dec 21, 2026",
+  "collected_at": "2026-12-21T19:51:59.773003+00:00",
   "repos": [
     {
       "name": "Agent-Tesla-Malware-Analysis-and-Detection-Engineering",
@@ -44,7 +44,7 @@
         "github-pages",
         "portfolio"
       ],
-      "pushed_at": "2026-12-20T15:43:15Z",
+      "pushed_at": "2026-12-21T19:51:39Z",
       "stargazers_count": 0
     },
     {
@@ -79,9 +79,26 @@
       "stargazers_count": 0
     },
     {
-      "name": "Machine-Learning-Security-Lab",
-      "topics": [],
-      "pushed_at": "2026-12-18T17:55:37Z",
+      "name": "Least-Privilege-IAM-Design",
+      "topics": [
+        "azure-rbac",
+        "cloud-security",
+        "identity-access-management",
+        "least-privilege"
+      ],
+      "pushed_at": "2026-12-21T19:34:23Z",
+      "stargazers_count": 0
+    },
+    {
+      "name": "ML-Attacks-and-Defenses",
+      "topics": [
+        "adversarial-machine-learning",
+        "data-poisoning",
+        "machine-learning-security",
+        "owasp-ml-top-10",
+        "pytorch"
+      ],
+      "pushed_at": "2026-12-21T17:17:30Z",
       "stargazers_count": 0
     },
     {
@@ -140,8 +157,14 @@
     },
     {
       "name": "STIX-TAXII-Threat-Intel-Automated-Summary",
-      "topics": [],
-      "pushed_at": "2026-12-20T08:06:45Z",
+      "topics": [
+        "intelligence-analysis",
+        "llm",
+        "security-automation",
+        "stix-taxii",
+        "threat-intelligence"
+      ],
+      "pushed_at": "2026-12-21T19:49:59Z",
       "stargazers_count": 0
     },
     {
@@ -521,13 +544,17 @@
     {
       "name": "bran-dot-flake.github.io",
       "languages": {
-        "JavaScript": 1889,
+        "JavaScript": 1949,
         "CSS": 695,
         "Python": 504,
         "HTML": 376
       },
-      "files": 106,
+      "files": 107,
       "commits": [
+        {
+          "sha": "c51428e6a69c74198523394377426f68b7c0bcee",
+          "date": "2026-12-21T16:55:29Z"
+        },
         {
           "sha": "84e000d5c3cd7cb92b82bc95f1145617ef57ccd3",
           "date": "2026-12-18T21:28:55Z"
@@ -841,7 +868,13 @@
       ]
     },
     {
-      "name": "Machine-Learning-Security-Lab",
+      "name": "Least-Privilege-IAM-Design",
+      "languages": {},
+      "files": 0,
+      "commits": []
+    },
+    {
+      "name": "ML-Attacks-and-Defenses",
       "languages": {
         "Jupyter Notebook": 1383
       },
@@ -1128,12 +1161,44 @@
       "name": "STIX-TAXII-Threat-Intel-Automated-Summary",
       "languages": {
         "Python": 10961,
-        "JavaScript": 1584,
-        "CSS": 309,
+        "JavaScript": 1647,
+        "CSS": 315,
         "HTML": 34
       },
-      "files": 135,
+      "files": 127,
       "commits": [
+        {
+          "sha": "91ffa2080da06151842ae1c6ab639ed46712486a",
+          "date": "2026-12-21T19:49:54Z"
+        },
+        {
+          "sha": "50732fd298b36b35992002693dc1630fadd24d91",
+          "date": "2026-12-21T19:38:26Z"
+        },
+        {
+          "sha": "c131baa7fac3f48f59209864e0d667c2cead1fe7",
+          "date": "2026-12-21T19:36:13Z"
+        },
+        {
+          "sha": "e544a5de14de16b405dce68297c056719d8418aa",
+          "date": "2026-12-21T19:34:42Z"
+        },
+        {
+          "sha": "2d9fcb9a668178f1512b1ee99e56ed2c22a8998e",
+          "date": "2026-12-21T17:10:42Z"
+        },
+        {
+          "sha": "c33acbdcfe7c69bdef58f6e6e88f776abe9fac51",
+          "date": "2026-12-21T17:05:32Z"
+        },
+        {
+          "sha": "8ffb4b9485cf298468b2eb252f8092709f90b2cc",
+          "date": "2026-12-21T15:22:15Z"
+        },
+        {
+          "sha": "32e1d8b3fb90a5ffaf56aebef254d7815f8eed96",
+          "date": "2026-12-21T15:04:13Z"
+        },
         {
           "sha": "1b9b49c20bf420d4b36579cc8c8db0e7aad14767",
           "date": "2026-12-09T15:44:58Z"
