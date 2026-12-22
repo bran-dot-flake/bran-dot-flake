@@ -1,4 +1,4 @@
-<img src="assets/dashboard.svg?v=20261221195159" width="900" alt="Public work: 21,399 lines of code, 536 tracked files, 316 non-bot commits in 90 days, 17 repositories. Topic counts: DFIR: 4, Threat hunting: 2, Automation: 2, Cloud security: 2, Network analysis: 2." />
+<img src="assets/dashboard.svg?v=20261222173710" width="900" alt="Public work: 21,409 lines of code, 561 tracked files, 349 non-bot commits in 90 days, 18 repositories. Topic counts: DFIR: 4, Threat hunting: 2, Automation: 2, Cloud security: 2, Network analysis: 2." />
 
 ### Tools I work with
 

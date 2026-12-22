@@ -1,6 +1,6 @@
 {
-  "updated": "Dec 21, 2026",
-  "collected_at": "2026-12-21T19:51:59.773003+00:00",
+  "updated": "Dec 22, 2026",
+  "collected_at": "2026-12-22T17:37:10.962304+00:00",
   "repos": [
     {
       "name": "Agent-Tesla-Malware-Analysis-and-Detection-Engineering",
@@ -44,7 +44,7 @@
         "github-pages",
         "portfolio"
       ],
-      "pushed_at": "2026-12-21T19:51:39Z",
+      "pushed_at": "2026-12-22T17:36:18Z",
       "stargazers_count": 0
     },
     {
@@ -76,6 +76,16 @@
         "splunk"
       ],
       "pushed_at": "2026-11-09T19:03:00Z",
+      "stargazers_count": 0
+    },
+    {
+      "name": "GRC-Gap-Assessment",
+      "topics": [
+        "gap-assessment",
+        "nist-csf-2-0",
+        "risk-register"
+      ],
+      "pushed_at": "2026-12-21T21:27:05Z",
       "stargazers_count": 0
     },
     {
@@ -164,7 +174,7 @@
         "stix-taxii",
         "threat-intelligence"
       ],
-      "pushed_at": "2026-12-21T19:49:59Z",
+      "pushed_at": "2026-12-22T08:05:56Z",
       "stargazers_count": 0
     },
     {
@@ -544,7 +554,7 @@
     {
       "name": "bran-dot-flake.github.io",
       "languages": {
-        "JavaScript": 1949,
+        "JavaScript": 1959,
         "CSS": 695,
         "Python": 504,
         "HTML": 376
@@ -670,18 +680,6 @@
         {
           "sha": "657763b70cb663f0c8c03917d132018458241be9",
           "date": "2026-09-24T15:16:53Z"
-        },
-        {
-          "sha": "0b7e8b942edf88a3db37441c4a2cad0102102284",
-          "date": "2026-09-23T17:24:45Z"
-        },
-        {
-          "sha": "ab8408a0a237615c7c19d00ce050bca0e7bac5bf",
-          "date": "2026-09-23T15:15:13Z"
-        },
-        {
-          "sha": "1f1d2edad568a8153eb9b25df15722e51c0e5955",
-          "date": "2026-09-23T15:15:03Z"
         }
       ]
     },
@@ -868,10 +866,154 @@
       ]
     },
     {
+      "name": "GRC-Gap-Assessment",
+      "languages": {},
+      "files": 7,
+      "commits": [
+        {
+          "sha": "700a94266f867ed27d9fd1dbaae33754d7429829",
+          "date": "2026-12-21T21:27:03Z"
+        },
+        {
+          "sha": "ed311ea0339f6cab48496dba3da409bd8c6a5f9d",
+          "date": "2026-12-21T21:06:01Z"
+        },
+        {
+          "sha": "61c24937c716c87ed76783344553440e6018a827",
+          "date": "2026-12-21T20:55:36Z"
+        },
+        {
+          "sha": "8f20014c3017919e5ae721fdad15114cd98e5ec3",
+          "date": "2026-12-21T20:55:27Z"
+        },
+        {
+          "sha": "aacce3270febb0dea924699e3deff6d3ad93fac9",
+          "date": "2026-12-21T20:47:18Z"
+        }
+      ]
+    },
+    {
       "name": "Least-Privilege-IAM-Design",
       "languages": {},
-      "files": 0,
-      "commits": []
+      "files": 19,
+      "commits": [
+        {
+          "sha": "4bee01f03e4d4f4497ff82631ad48d673ff2dae7",
+          "date": "2026-12-18T21:23:50Z"
+        },
+        {
+          "sha": "367f5bf8467bf3dd9080e20949543ac4b7496790",
+          "date": "2026-12-18T21:16:01Z"
+        },
+        {
+          "sha": "610281edc50ab74cdc9ba49406d904f105044088",
+          "date": "2026-12-18T21:04:00Z"
+        },
+        {
+          "sha": "ac841f3c5d1eef95de31fd6451f2dc96d1986461",
+          "date": "2026-12-18T21:01:23Z"
+        },
+        {
+          "sha": "6016100c07b4472a747c325292fd90cdcf2fd4de",
+          "date": "2026-12-18T21:00:47Z"
+        },
+        {
+          "sha": "7e5e77e80d52a8118d60957045d782f67331882e",
+          "date": "2026-12-18T21:00:03Z"
+        },
+        {
+          "sha": "4ed6dfb3135429a21bb9ac86cc50cc3d4469229a",
+          "date": "2026-12-18T20:58:55Z"
+        },
+        {
+          "sha": "6b9e2bf07c85d4c0907dbeb6c175ce934e422bff",
+          "date": "2026-12-18T20:47:24Z"
+        },
+        {
+          "sha": "3847343bd6fbbba69b43892b0893dac4acb6e6ca",
+          "date": "2026-12-18T20:26:02Z"
+        },
+        {
+          "sha": "66b4f4629ca7861a3a712bcc55e32501d12dfd22",
+          "date": "2026-12-18T20:14:17Z"
+        },
+        {
+          "sha": "3f23617f58d86f75a6b2f67c1acae61c3053b001",
+          "date": "2026-12-18T19:51:23Z"
+        },
+        {
+          "sha": "ef02266330eb3e216573a86fc7398bb69a2cfc04",
+          "date": "2026-12-18T18:19:49Z"
+        },
+        {
+          "sha": "5754448999f3bbcdba83477db8fe77a820c1b834",
+          "date": "2026-12-18T18:18:12Z"
+        },
+        {
+          "sha": "5b10155627abfb58ace3508008ada22af92c9b82",
+          "date": "2026-12-18T17:55:26Z"
+        },
+        {
+          "sha": "4497eec225db44f783d48364fc0fec4bfb321b3d",
+          "date": "2026-12-18T17:55:25Z"
+        },
+        {
+          "sha": "d9b439b6f01c1bbb5681ee9b21e3944750656ec0",
+          "date": "2026-12-18T17:55:24Z"
+        },
+        {
+          "sha": "3a9e8386f67c7314e06aeabe004c0f47d20fd250",
+          "date": "2026-12-18T17:55:23Z"
+        },
+        {
+          "sha": "60aa33dac06fa63735bba452dc026afa2c181d3f",
+          "date": "2026-12-18T17:55:22Z"
+        },
+        {
+          "sha": "ccc17f7bc25dd31e5b5d6b1110b2469e782541d7",
+          "date": "2026-12-18T17:55:21Z"
+        },
+        {
+          "sha": "bdfa533061fe674de075d1f857495204e72e5818",
+          "date": "2026-12-18T17:55:20Z"
+        },
+        {
+          "sha": "953d0209354418fe29e863d08811337e2d0b8027",
+          "date": "2026-12-18T17:55:19Z"
+        },
+        {
+          "sha": "26b020ed43d638f4fbdfc7323b363e49e27da0b3",
+          "date": "2026-12-18T17:55:18Z"
+        },
+        {
+          "sha": "eac8a5b582fcb01c32e05308df09a8573d8c681b",
+          "date": "2026-12-18T17:55:17Z"
+        },
+        {
+          "sha": "0ea0f947b98883aba55dd88cb07f09d5f92ad4dd",
+          "date": "2026-12-18T17:55:16Z"
+        },
+        {
+          "sha": "a4f270ed0c0a6df13c003133b8611664f419835f",
+          "date": "2026-12-18T17:55:15Z"
+        },
+        {
+          "sha": "86631f777aab4acb14f28c886012b25b53a5c244",
+          "date": "2026-12-18T17:55:14Z"
+        },
+        {
+          "sha": "c694832c3edea976d7b9ef3505e027c871d3b704",
+          "date": "2026-12-18T17:55:13Z"
+        },
+        {
+          "sha": "1c1668c59e7818176aa8c60e07b6264886b3dce9",
+          "date": "2026-12-18T17:55:12Z"
+        },
+        {
+          "sha": "5e67ee77d8173e12d9373851e4cc7bb972809135",
+          "date": "2026-12-18T14:53:05Z"
+        }
+      ]
     },
     {
       "name": "ML-Attacks-and-Defenses",
@@ -1165,8 +1307,16 @@
         "CSS": 315,
         "HTML": 34
       },
-      "files": 127,
+      "files": 126,
       "commits": [
+        {
+          "sha": "229ad7f6cdcc0bb75c40fa9dd2b2d6008c1a0f70",
+          "date": "2026-12-21T20:28:31Z"
+        },
+        {
+          "sha": "033dd192edf585592528dc9908ac751636d7c0ca",
+          "date": "2026-12-21T20:27:18Z"
+        },
         {
           "sha": "91ffa2080da06151842ae1c6ab639ed46712486a",
           "date": "2026-12-21T19:49:54Z"
