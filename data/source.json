@@ -1,6 +1,6 @@
 {
-  "updated": "Dec 23, 2026",
-  "collected_at": "2026-12-23T17:27:54.620980+00:00",
+  "updated": "Dec 24, 2026",
+  "collected_at": "2026-12-24T17:21:58.676498+00:00",
   "repos": [
     {
       "name": "Agent-Tesla-Malware-Analysis-and-Detection-Engineering",
@@ -44,7 +44,7 @@
         "github-pages",
         "portfolio"
       ],
-      "pushed_at": "2026-12-23T17:26:50Z",
+      "pushed_at": "2026-12-24T17:20:44Z",
       "stargazers_count": 0
     },
     {
@@ -85,7 +85,7 @@
         "nist-csf-2-0",
         "risk-register"
       ],
-      "pushed_at": "2026-12-21T21:27:05Z",
+      "pushed_at": "2026-12-23T18:35:05Z",
       "stargazers_count": 0
     },
     {
@@ -174,7 +174,7 @@
         "stix-taxii",
         "threat-intelligence"
       ],
-      "pushed_at": "2026-12-23T08:10:28Z",
+      "pushed_at": "2026-12-24T08:09:17Z",
       "stargazers_count": 0
     },
     {
@@ -866,6 +866,18 @@
       "languages": {},
       "files": 7,
       "commits": [
+        {
+          "sha": "55048cf94cde664c0ce36261944c0f6d7bd2f4a8",
+          "date": "2026-12-23T18:35:05Z"
+        },
+        {
+          "sha": "258da64319fc3c2f3f710ffdf3fb9379f125ee2a",
+          "date": "2026-12-23T18:27:27Z"
+        },
+        {
+          "sha": "61630d3d5804cd9c77b9997038d7dbbb00649e34",
+          "date": "2026-12-23T17:55:07Z"
+        },
         {
           "sha": "700a94266f867ed27d9fd1dbaae33754d7429829",
           "date": "2026-12-21T21:27:03Z"
