@@ -1,6 +1,6 @@
 {
-  "updated": "Dec 31, 2026",
-  "collected_at": "2026-12-31T17:58:35.937145+00:00",
+  "updated": "Jan 01, 2027",
+  "collected_at": "2027-01-01T18:20:46.930845+00:00",
   "repos": [
     {
       "name": "Agent-Tesla-Malware-Analysis-and-Detection-Engineering",
@@ -44,7 +44,7 @@
         "github-pages",
         "portfolio"
       ],
-      "pushed_at": "2026-12-31T17:58:04Z",
+      "pushed_at": "2027-01-01T18:19:36Z",
       "stargazers_count": 0
     },
     {
@@ -174,7 +174,7 @@
         "stix-taxii",
         "threat-intelligence"
       ],
-      "pushed_at": "2026-12-31T08:10:10Z",
+      "pushed_at": "2027-01-01T08:06:43Z",
       "stargazers_count": 0
     },
     {
